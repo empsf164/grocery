@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="description" content="Register a free FreshMarket account to claim your welcome loyalty stars and customize your grocery delivery slots.">
+    <title>Create Free Account - FreshMarket</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- CENTERED BRAND HEADER -->
+    <div class="text-center pt-5 pb-3">
+        <a href="index.html" class="brand-logo d-inline-flex align-items-center gap-2 fs-3 text-decoration-none">
+            <i class="bi bi-basket3-fill text-success"></i>
+            <span>Fresh<span class="brand-logo-accent">Market</span></span>
+        </a>
+    </div>
+
+    <!-- SIGN UP WRAPPER -->
+    <main class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-9">
+                <div class="card p-4 p-md-5 border rounded bg-surface shadow-lg gsap-reveal">
+                    <div class="text-center mb-4">
+                        <h2 class="h3 fw-bold text-success">Create Free Account</h2>
+                        <p class="text-muted small">Earn 50 Loyalty Stars instantly upon registration</p>
+                    </div>
+
+                    <form onsubmit="event.preventDefault(); alert('Account successfully created! Claiming 50 Loyalty Stars.'); window.location.href='index.html';">
+                        <div class="row g-3 mb-3">
+                            <div class="col-sm-6">
+                                <label for="reg-name" class="form-label small text-muted">Full Name</label>
+                                <input type="text" class="form-control" id="reg-name" required placeholder="Name">
+                            </div>
+                            <div class="col-sm-6">
+                                <label for="reg-email" class="form-label small text-muted">Email address</label>
+                                <input type="email" class="form-control" id="reg-email" required placeholder="Email">
+                            </div>
+                        </div>
+
+                        <div class="row g-3 mb-3">
+                            <div class="col-sm-6">
+                                <label for="reg-pwd" class="form-label small text-muted">Password</label>
+                                <input type="password" class="form-control" id="reg-pwd" required placeholder="Password">
+                            </div>
+                            <div class="col-sm-6">
+                                <label for="reg-confpwd" class="form-label small text-muted">Confirm Password</label>
+                                <input type="password" class="form-control" id="reg-confpwd" required placeholder="Confirm">
+                            </div>
+                        </div>
+
+                        <!-- Grocery Preferences -->
+                        <div class="mb-4 mt-3">
+                            <label class="form-label small text-muted d-block fw-bold">Customize Your Grocery Feed:</label>
+                            <div class="row g-2">
+                                <div class="col-6">
+                                    <label class="custom-control mb-1">
+                                        <input type="checkbox" name="pref" value="organic">
+                                        <span class="small">100% Organic Products</span>
+                                    </label>
+                                </div>
+                                <div class="col-6">
+                                    <label class="custom-control mb-1">
+                                        <input type="checkbox" name="pref" value="vegan">
+                                        <span class="small">Vegan & Plant-Based</span>
+                                    </label>
+                                </div>
+                                <div class="col-6">
+                                    <label class="custom-control mb-1">
+                                        <input type="checkbox" name="pref" value="express">
+                                        <span class="small">Fast 30-min Essentials</span>
+                                    </label>
+                                </div>
+                                <div class="col-6">
+                                    <label class="custom-control mb-1">
+                                        <input type="checkbox" name="pref" value="family">
+                                        <span class="small">Bulk Family Deals</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="reg-terms" required>
+                            <label class="form-check-label small text-muted" for="reg-terms">
+                                I accept the <a href="faq.html" class="text-success text-decoration-underline">Terms of Service</a> & <a href="faq.html" class="text-success text-decoration-underline">Privacy Guidelines</a>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary-custom w-100 py-3 fw-bold mb-3">Register Account</button>
+                    </form>
+
+                    <!-- OAuth Mocks -->
+                    <div class="text-center mb-3 mt-4">
+                        <span class="text-muted small">Or Sign Up with:</span>
+                    </div>
+                    <div class="d-flex gap-2 mb-4">
+                        <button class="btn btn-outline-dark flex-grow-1 py-2 text-muted small" onclick="alert('OAuth simulated!')"><i class="bi bi-google text-danger me-1"></i> Google</button>
+                        <button class="btn btn-outline-dark flex-grow-1 py-2 text-muted small" onclick="alert('OAuth simulated!')"><i class="bi bi-facebook text-primary me-1"></i> Facebook</button>
+                    </div>
+
+                    <div class="text-center border-top pt-3">
+                        <span class="text-muted small">Already registered? <a href="login.html" class="fw-bold text-success text-decoration-underline">Login Here</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+        <!-- FOOTER -->
+    <footer class="py-4 text-center text-muted small mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 FreshMarket Store. All Rights Reserved. Made for modern shoppers.</p>
+        </div>
+    </footer>
+</body>
+</html>

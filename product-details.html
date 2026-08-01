@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="description" content="View product specifications, nutritional profiles, organic reviews, and storage instructions for fresh organic groceries.">
+    <title>Organic Crisp Honeycrisp Apples - FreshMarket</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- TOP INFO BAR -->
+    <div class="top-bar d-flex align-items-center">
+        <div class="container d-flex justify-content-between">
+            <div>
+                <span class="me-3 text-muted"><i class="bi bi-telephone-fill text-success me-1"></i> +1 (555) 234-5678</span>
+                <span class="text-muted"><i class="bi bi-geo-alt-fill text-success me-1"></i> 120 Organic Way, Fresh Valley</span>
+            </div>
+            <div>
+                <a href="faq.html" class="text-muted me-3">Help Center</a>
+                <a href="checkout.html" class="text-muted me-3">Track Order</a>
+                <span class="text-muted">Freshness Guaranteed 100%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER / NAVIGATION -->
+    <header class="header-main">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-xl-3 col-6 d-flex align-items-center">
+                    <a href="index.html" class="brand-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                </div>
+                <div class="col-xl-5 d-none d-xl-block">
+                    <nav class="d-flex justify-content-center gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom active">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom">Blog</a>
+                        <a href="faq.html" class="nav-link-custom">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                    </nav>
+                </div>
+                <div class="col-xl-4 col-6 d-flex align-items-center justify-content-end gap-3">
+                    <form action="shop.html" class="search-form d-none d-sm-block flex-grow-1 max-width-250">
+                        <i class="bi bi-search search-icon"></i>
+                        <input type="text" placeholder="Search groceries...">
+                    </form>
+                    <button class="header-action-btn theme-toggle d-none d-xl-flex" aria-label="Toggle Theme">
+                        <i class="bi bi-moon-stars-fill text-muted"></i>
+                    </button>
+                    <a href="wishlist.html" class="header-action-btn d-none d-xl-flex " aria-label="View Wishlist">
+                        <i class="bi bi-heart"></i>
+                        <span class="badge-counter wishlist-count">0</span>
+                    </a>
+                    <a href="cart.html" class="header-action-btn d-none d-xl-flex " aria-label="View Shopping Cart">
+                        <i class="bi bi-cart3"></i>
+                        <span class="badge-counter cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="header-action-btn d-none d-xl-flex" aria-label="User Account">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                                        <button class="btn btn-outline-success d-xl-none d-flex align-items-center" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="bi bi-list fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="collapse d-xl-none mt-3" id="mobileMenu">
+                <div class="bg-surface p-3 border rounded">
+                    <form action="shop.html" class="search-form mb-3">
+                        <i class="bi bi-search search-icon"></i>
+                        <input type="text" placeholder="Search groceries...">
+                    </form>
+                    <nav class="d-flex flex-column gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom active">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom">Blog</a>
+                        <a href="faq.html" class="nav-link-custom">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                                            </nav>
+                    
+                    <!-- Mobile Action Icons Row -->
+                    <div class="d-flex justify-content-around py-3 mt-3 border-top">
+                        <button class="header-action-btn theme-toggle" aria-label="Toggle Theme">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                        <a href="wishlist.html" class="header-action-btn position-relative" aria-label="View Wishlist">
+                            <i class="bi bi-heart"></i>
+                            <span class="badge-counter wishlist-count">0</span>
+                        </a>
+                        <a href="cart.html" class="header-action-btn position-relative" aria-label="View Shopping Cart">
+                            <i class="bi bi-cart3"></i>
+                            <span class="badge-counter cart-count">0</span>
+                        </a>
+                        <a href="login.html" class="header-action-btn" aria-label="User Account">
+                            <i class="bi bi-person-circle"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS -->
+    <section class="page-banner">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="mb-0 fs-2">Product Details</h1>
+                <ul class="breadcrumb-custom">
+                    <li class="breadcrumb-custom-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-custom-item"><a href="shop.html">Shop</a></li>
+                    <li class="breadcrumb-custom-item active">Crisp Honeycrisp Apples</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETAIL DETAILS CONTAINER -->
+    <main class="container py-4">
+        <div class="row g-5">
+            <!-- Product Gallery Column (Col 6) -->
+            <div class="col-lg-6">
+                <div class="product-gallery-main">
+                    <img src="assets/images/products/apple.jpg" alt="Honeycrisp Apples" id="main-product-gallery-img">
+                </div>
+                <div class="product-gallery-thumbs">
+                    <div class="product-gallery-thumb active"><img src="assets/images/products/apple.jpg" alt="Apple Side 1"></div>
+                    <div class="product-gallery-thumb"><img src="assets/images/products/banana.jpg" alt="Banana Reference"></div>
+                    <div class="product-gallery-thumb"><img src="assets/images/products/strawberry.jpg" alt="Berry Reference"></div>
+                    <div class="product-gallery-thumb"><img src="assets/images/products/broccoli.jpg" alt="Veggie Reference"></div>
+                </div>
+            </div>
+
+            <!-- Product Details Column (Col 6) -->
+            <div class="col-lg-6">
+                <div class="product-detail-info">
+                    <span class="badge bg-success mb-2">In Stock</span>
+                    <h1 class="product-detail-title">Organic Crisp Honeycrisp Apples</h1>
+                    
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <div class="text-warning">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <span class="text-muted small">(48 Customer Reviews)</span>
+                    </div>
+
+                    <div class="d-flex align-items-baseline gap-2 mb-4">
+                        <span class="fs-2 fw-extrabold text-success price">$3.99</span>
+                        <span class="text-muted">/ lb</span>
+                    </div>
+
+                    <p class="text-muted mb-4">Our premium organic Honeycrisp apples are sweet, firm, and exceptionally crunchy. Harvested fresh from family-owned orchards in Washington State and handled with absolute care.</p>
+
+                    <!-- Specifications list -->
+                    <ul class="list-unstyled mb-4 text-muted small">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Origin:</strong> Washington State, USA</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Farming Type:</strong> USDA Certified Organic</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i><strong>Freshness:</strong> Picked within 48 Hours</li>
+                    </ul>
+
+                    <!-- Cart and wishlist control -->
+                    <div class="d-flex align-items-center gap-3 mb-4">
+                        <div class="qty-selector">
+                            <button class="qty-btn" onclick="let input = document.getElementById('details-qty'); if(input.value > 1) input.value--">-</button>
+                            <input type="text" id="details-qty" class="qty-input" value="1" readonly>
+                            <button class="qty-btn" onclick="let input = document.getElementById('details-qty'); input.value++">+</button>
+                        </div>
+                        
+                        <button class="btn btn-primary-custom flex-grow-1 py-3" onclick="addToCart('1', 'Crisp Honeycrisp Apples', 3.99, 'assets/images/products/apple.jpg', parseInt(document.getElementById('details-qty').value))">
+                            <i class="bi bi-cart-plus-fill me-2"></i> Add to Cart
+                        </button>
+                        
+                        <button class="btn btn-icon-only py-3 wishlist-trigger" data-id="1" data-name="Crisp Honeycrisp Apples" data-price="3.99" data-image="assets/images/products/apple.jpg" style="height:55px; width:55px;">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- INFO TABS SECTION -->
+        <section class="mt-5 pt-4">
+            <ul class="nav nav-tabs gap-2 border-bottom mb-4" id="detailsTab" role="tablist" style="border-width:2px;">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-dark fw-bold border-0 active" id="desc-tab" data-bs-toggle="tab" data-bs-target="#desc-pane" type="button" role="tab" aria-controls="desc-pane" aria-selected="true" onclick="event.preventDefault(); document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active')); this.classList.add('active'); document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('show','active')); document.getElementById('desc-pane').classList.add('show','active')">Description</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-muted fw-bold border-0" id="nutrition-tab" data-bs-toggle="tab" data-bs-target="#nutrition-pane" type="button" role="tab" aria-controls="nutrition-pane" aria-selected="false" onclick="event.preventDefault(); document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active')); this.classList.add('active'); document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('show','active')); document.getElementById('nutrition-pane').classList.add('show','active')">Nutrition Facts</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-muted fw-bold border-0" id="storage-tab" data-bs-toggle="tab" data-bs-target="#storage-pane" type="button" role="tab" aria-controls="storage-pane" aria-selected="false" onclick="event.preventDefault(); document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active')); this.classList.add('active'); document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('show','active')); document.getElementById('storage-pane').classList.add('show','active')">Storage & Care</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-muted fw-bold border-0" id="reviews-tab" data-bs-toggle="tab" data-bs-target="#reviews-pane" type="button" role="tab" aria-controls="reviews-pane" aria-selected="false" onclick="event.preventDefault(); document.querySelectorAll('.nav-link').forEach(l=>l.classList.remove('active')); this.classList.add('active'); document.querySelectorAll('.tab-pane').forEach(p=>p.classList.remove('show','active')); document.getElementById('reviews-pane').classList.add('show','active')">Reviews (48)</button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="detailsTabContent">
+                <!-- Description Pane -->
+                <div class="tab-pane fade show active" id="desc-pane" role="tabpanel" aria-labelledby="desc-tab">
+                    <p class="text-muted">Honeycrisp apples are prized for their juiciness and uniquely light, crisp texture. Their flavor is sweet with a touch of tartness, making them excellent for eating raw, adding to summer fruit salads, or pressing into fresh cider.</p>
+                    <p class="text-muted">Every apple is harvested by hand, washed in chemical-free mineral water, and stored in temperature-controlled spaces to preserve crispness and natural enzymatic qualities until delivery.</p>
+                </div>
+
+                <!-- Nutrition Facts Pane -->
+                <div class="tab-pane fade" id="nutrition-pane" role="tabpanel" aria-labelledby="nutrition-tab">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <table class="nutrition-table text-muted">
+                                <thead>
+                                    <tr>
+                                        <th>Nutrient Profile</th>
+                                        <th>Per Medium Apple (182g)</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Calories</td>
+                                        <td>95 kcal</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Dietary Fiber</td>
+                                        <td>4.4 g (17% DV)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Vitamin C</td>
+                                        <td>14% DV</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Potassium</td>
+                                        <td>195 mg (6% DV)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Carbohydrates</td>
+                                        <td>25 g</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Storage Pane -->
+                <div class="tab-pane fade" id="storage-pane" role="tabpanel" aria-labelledby="storage-tab">
+                    <p class="text-muted">To maintain maximum crispness and prevent bruising, follow these storage guidelines:</p>
+                    <ul class="text-muted">
+                        <li class="mb-2">Keep refrigerated in the crisper drawer to keep them crunchy for up to 4 weeks.</li>
+                        <li class="mb-2">Keep apples separate from leafy green vegetables, as apples emit ethylene gas which speeds up decay in greens.</li>
+                        <li class="mb-2">Wash only right before eating. Wash thoroughly under cold water.</li>
+                    </ul>
+                </div>
+
+                <!-- Reviews Pane -->
+                <div class="tab-pane fade" id="reviews-pane" role="tabpanel" aria-labelledby="reviews-tab">
+                    <div class="row g-4">
+                        <!-- Review list -->
+                        <div class="col-md-6">
+                            <div class="border rounded p-3 mb-3 bg-surface">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="mb-0">Sarah Jenkins</h6>
+                                    <span class="text-warning small"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
+                                </div>
+                                <p class="text-muted small mb-0">Unbelievably fresh and crunchy! Tastes like they were picked straight from the orchard this morning. Will buy weekly.</p>
+                            </div>
+                            <div class="border rounded p-3 mb-3 bg-surface">
+                                <div class="d-flex justify-content-between align-items-center mb-2">
+                                    <h6 class="mb-0">Marcus Thorne</h6>
+                                    <span class="text-warning small"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></span>
+                                </div>
+                                <p class="text-muted small mb-0">Very sweet with a slight tart finish. High quality organic produce, no blemishes at all.</p>
+                            </div>
+                        </div>
+
+                        <!-- Add Review Form -->
+                        <div class="col-md-6">
+                            <div class="bg-light p-4 rounded border">
+                                <h5>Add Customer Review</h5>
+                                <form onsubmit="event.preventDefault(); alert('Review submitted for approval!'); this.reset();">
+                                    <div class="mb-3">
+                                        <label class="form-label small text-muted">Your Rating:</label>
+                                        <div class="rating-interactive-stars text-warning fs-4 cursor-pointer" data-rating="0">
+                                            <i class="bi bi-star"></i>
+                                            <i class="bi bi-star"></i>
+                                            <i class="bi bi-star"></i>
+                                            <i class="bi bi-star"></i>
+                                            <i class="bi bi-star"></i>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="review-msg" class="form-label small text-muted">Review Message:</label>
+                                        <textarea class="form-control" id="review-msg" rows="3" required placeholder="Write your review..."></textarea>
+                                    </div>
+                                    <div class="row g-2 mb-3">
+                                        <div class="col">
+                                            <label for="review-name" class="form-label small text-muted">Name:</label>
+                                            <input type="text" class="form-control" id="review-name" required placeholder="Name">
+                                        </div>
+                                        <div class="col">
+                                            <label for="review-email" class="form-label small text-muted">Email:</label>
+                                            <input type="email" class="form-control" id="review-email" required placeholder="Email">
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary-custom w-100">Submit Review</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- FOOTER -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Column 1: Story -->
+                <div class="col-lg-3 col-md-6">
+                    <a href="index.html" class="footer-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                    <p class="footer-desc">Premium quality grocery store delivering the finest local produce, organic farm selections, artisan dairy, and everyday home needs right to your doorstep.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Categories -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Shop Categories</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="shop.html">Fresh Fruits & Vegetables</a></li>
+                        <li><a href="shop.html">Organic Farm Boxes</a></li>
+                        <li><a href="shop.html">Milk, butter & Dairy</a></li>
+                        <li><a href="shop.html">Breads & Artisan Sourdough</a></li>
+                        <li><a href="shop.html">Cold Juices & Beverages</a></li>
+                        <li><a href="shop.html">Pantry Essentials & Snacks</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Customer Support -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Customer Support</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="faq.html">FAQ Accordion Help</a></li>
+                        <li><a href="contact.html">Store Locations Map</a></li>
+                        <li><a href="checkout.html">Track Shipping Status</a></li>
+                        <li><a href="about.html">About Quality Standards</a></li>
+                        <li><a href="faq.html">Returns & Replacement Policy</a></li>
+                        <li><a href="faq.html">Safe Payment Methods</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Our Newsletter</h5>
+                    <p class="footer-desc">Subscribe to get seasonal organic updates, exclusive discount coupons, and farm news.</p>
+                    <form onsubmit="event.preventDefault(); alert('Subscribed successfully!');" class="d-flex flex-column gap-2">
+                        <input type="email" class="form-control py-2 px-3" placeholder="Your Email Address" required style="border-radius: var(--radius-sm); font-size: 0.9rem;">
+                        <button type="submit" class="btn btn-primary-custom py-2 w-100">Subscribe Newsletter</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                <p class="mb-2 mb-sm-0">&copy; 2026 FreshMarket Store. All Rights Reserved. Made for modern shoppers.</p>
+                <div class="d-flex gap-3">
+                    <a href="faq.html" class="text-muted">Privacy Policy</a>
+                    <a href="faq.html" class="text-muted">Terms of Service</a>
+                    <a href="faq.html" class="text-muted">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="description" content="Find answers to shipping slots, returns, refunds, loyalty points, and organic safety protocols on FreshMarket.">
+    <title>Frequently Asked Questions - FreshMarket</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- TOP INFO BAR -->
+    <div class="top-bar d-flex align-items-center">
+        <div class="container d-flex justify-content-between">
+            <div>
+                <span class="me-3 text-muted"><i class="bi bi-telephone-fill text-success me-1"></i> +1 (555) 234-5678</span>
+                <span class="text-muted"><i class="bi bi-geo-alt-fill text-success me-1"></i> 120 Organic Way, Fresh Valley</span>
+            </div>
+            <div>
+                <a href="contact.html" class="text-muted me-3">Contact Support</a>
+                <a href="checkout.html" class="text-muted me-3">Track Order</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="header-main">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-xl-3 col-6 d-flex align-items-center">
+                    <a href="index.html" class="brand-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                </div>
+                <div class="col-xl-5 d-none d-xl-block">
+                    <nav class="d-flex justify-content-center gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom">Blog</a>
+                        <a href="faq.html" class="nav-link-custom active">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                    </nav>
+                </div>
+                <div class="col-xl-4 col-6 d-flex align-items-center justify-content-end gap-3">
+                    <form action="shop.html" class="search-form d-none d-sm-block flex-grow-1 max-width-250">
+                        <i class="bi bi-search search-icon"></i>
+                        <input type="text" placeholder="Search groceries...">
+                    </form>
+                    <button class="header-action-btn theme-toggle d-none d-xl-flex" aria-label="Toggle Theme">
+                        <i class="bi bi-moon-stars-fill text-muted"></i>
+                    </button>
+                    <a href="wishlist.html" class="header-action-btn d-none d-xl-flex" aria-label="View Wishlist">
+                        <i class="bi bi-heart"></i>
+                        <span class="badge-counter wishlist-count">0</span>
+                    </a>
+                    <a href="cart.html" class="header-action-btn d-none d-xl-flex" aria-label="View Shopping Cart">
+                        <i class="bi bi-cart3"></i>
+                        <span class="badge-counter cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="header-action-btn d-none d-xl-flex" aria-label="User Account">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                                        <button class="btn btn-outline-success d-xl-none d-flex align-items-center" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="bi bi-list fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="collapse d-xl-none mt-3" id="mobileMenu">
+                <div class="bg-surface p-3 border rounded">
+                    <form action="shop.html" class="search-form mb-3">
+                        <i class="bi bi-search search-icon"></i>
+                        <input type="text" placeholder="Search groceries...">
+                    </form>
+                    <nav class="d-flex flex-column gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom">Blog</a>
+                        <a href="faq.html" class="nav-link-custom active">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                    </nav>                    
+                    <!-- Mobile Action Icons Row -->
+                    <div class="d-flex justify-content-around py-3 mt-3 border-top">
+                        <button class="header-action-btn theme-toggle" aria-label="Toggle Theme">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                        <a href="wishlist.html" class="header-action-btn position-relative " aria-label="View Wishlist">
+                            <i class="bi bi-heart"></i>
+                            <span class="badge-counter wishlist-count">0</span>
+                        </a>
+                        <a href="cart.html" class="header-action-btn position-relative " aria-label="View Shopping Cart">
+                            <i class="bi bi-cart3"></i>
+                            <span class="badge-counter cart-count">0</span>
+                        </a>
+                        <a href="login.html" class="header-action-btn" aria-label="User Account">
+                            <i class="bi bi-person-circle"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS -->
+    <section class="page-banner text-center">
+        <div class="container">
+            <h1 class="mb-2 fs-2">Frequently Asked Questions</h1>
+            <ul class="breadcrumb-custom justify-content-center">
+                <li class="breadcrumb-custom-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-custom-item active">FAQ</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- FAQ WRAPPER -->
+    <main class="container py-4">
+        <!-- Live Search Bar -->
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-6">
+                <div class="text-center mb-4">
+                    <h3>How can we help you today?</h3>
+                    <p class="text-muted">Type key terms like "refund", "time", or "organic" below.</p>
+                </div>
+                <div class="position-relative">
+                    <input type="text" class="form-control form-control-lg ps-5" placeholder="Search answers..." id="faq-search-input">
+                    <i class="bi bi-search text-success position-absolute start-0 top-50 translate-middle-y ms-3 fs-5"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!-- Group 1: Shipping -->
+                <h4 class="mb-3 text-success border-bottom pb-2"><i class="bi bi-truck me-2"></i> Shipping & Delivery</h4>
+                <div class="accordion mb-4" id="shippingAccordion">
+                    <div class="faq-accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="faq-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#shipping-1">
+                                What are your delivery coverage regions and timing blocks?
+                            </button>
+                        </h2>
+                        <div id="shipping-1" class="accordion-collapse collapse" data-bs-parent="#shippingAccordion">
+                            <div class="accordion-body text-muted">
+                                We currently dispatch within 15 major urban sectors. Express deliveries arrive in under 30 minutes, while scheduled boxes can be booked across 4-hour windows daily from 8 AM to 8 PM.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="faq-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#shipping-2">
+                                How do you ensure dairy and produce stay fresh during transit?
+                            </button>
+                        </h2>
+                        <div id="shipping-2" class="accordion-collapse collapse" data-bs-parent="#shippingAccordion">
+                            <div class="accordion-body text-muted">
+                                All our deliveries are dispatched in clean, solar-refrigerated vans. Produce is kept separate from milk and eggs at a constant 38°F (3°C) to prevent spoilage.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 2: Returns -->
+                <h4 class="mb-3 text-success border-bottom pb-2"><i class="bi bi-arrow-left-right me-2"></i> Returns & Replacements</h4>
+                <div class="accordion mb-4" id="refundsAccordion">
+                    <div class="faq-accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="faq-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#refunds-1">
+                                What is your 100% Freshness Guarantee return policy?
+                            </button>
+                        </h2>
+                        <div id="refunds-1" class="accordion-collapse collapse" data-bs-parent="#refundsAccordion">
+                            <div class="accordion-body text-muted">
+                                If you receive any item that is bruised, damaged, or past its prime, take a photo and upload it on our Support page. We will issue a replacement or refund to your credit card immediately.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 3: Loyalty & Membership -->
+                <h4 class="mb-3 text-success border-bottom pb-2"><i class="bi bi-star-fill me-2"></i> Loyalty & Membership</h4>
+                <div class="accordion mb-4" id="loyaltyAccordion">
+                    <div class="faq-accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="faq-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#loyalty-1">
+                                How do I earn and track loyalty stars?
+                            </button>
+                        </h2>
+                        <div id="loyalty-1" class="accordion-collapse collapse" data-bs-parent="#loyaltyAccordion">
+                            <div class="accordion-body text-muted">
+                                Loyalty stars are automatically calculated and added to your profile upon checkout. You earn 1 star for every $1 spent, and 2x stars on fresh organic harvest produce.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="faq-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#loyalty-2">
+                                What rewards can I redeem my stars for?
+                            </button>
+                        </h2>
+                        <div id="loyalty-2" class="accordion-collapse collapse" data-bs-parent="#loyaltyAccordion">
+                            <div class="accordion-body text-muted">
+                                You can redeem stars for discount codes (e.g. 100 stars = $5 off), free refrigerated delivery slots, or specialized artisanal cheeses and custom bread items in our catalog.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 4: Payments & Security -->
+                <h4 class="mb-3 text-success border-bottom pb-2"><i class="bi bi-shield-lock-fill me-2"></i> Payments & Security</h4>
+                <div class="accordion mb-4" id="securityAccordion">
+                    <div class="faq-accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="faq-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#security-1">
+                                Which payment methods are accepted?
+                            </button>
+                        </h2>
+                        <div id="security-1" class="accordion-collapse collapse" data-bs-parent="#securityAccordion">
+                            <div class="accordion-body text-muted">
+                                We accept Visa, Mastercard, American Express, PayPal, Apple Pay, and Cash on Delivery (COD) for your convenience.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="faq-accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="faq-accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#security-2">
+                                Are my transaction details secure?
+                            </button>
+                        </h2>
+                        <div id="security-2" class="accordion-collapse collapse" data-bs-parent="#securityAccordion">
+                            <div class="accordion-body text-muted">
+                                Absolutely. All transactions are fully encrypted using standard 256-bit SSL technology and processed through secure, PCI-DSS compliant credit card gateways. We never store card details.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+        <!-- FOOTER -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Column 1: Story -->
+                <div class="col-lg-3 col-md-6">
+                    <a href="index.html" class="footer-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                    <p class="footer-desc">Premium quality grocery store delivering the finest local produce, organic farm selections, artisan dairy, and everyday home needs right to your doorstep.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Categories -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Shop Categories</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="shop.html">Fresh Fruits & Vegetables</a></li>
+                        <li><a href="shop.html">Organic Farm Boxes</a></li>
+                        <li><a href="shop.html">Milk, butter & Dairy</a></li>
+                        <li><a href="shop.html">Breads & Artisan Sourdough</a></li>
+                        <li><a href="shop.html">Cold Juices & Beverages</a></li>
+                        <li><a href="shop.html">Pantry Essentials & Snacks</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Customer Support -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Customer Support</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="faq.html">FAQ Accordion Help</a></li>
+                        <li><a href="contact.html">Store Locations Map</a></li>
+                        <li><a href="checkout.html">Track Shipping Status</a></li>
+                        <li><a href="about.html">About Quality Standards</a></li>
+                        <li><a href="faq.html">Returns & Replacement Policy</a></li>
+                        <li><a href="faq.html">Safe Payment Methods</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Our Newsletter</h5>
+                    <p class="footer-desc">Subscribe to get seasonal organic updates, exclusive discount coupons, and farm news.</p>
+                    <form onsubmit="event.preventDefault(); alert('Subscribed successfully!');" class="d-flex flex-column gap-2">
+                        <input type="email" class="form-control py-2 px-3" placeholder="Your Email Address" required style="border-radius: var(--radius-sm); font-size: 0.9rem;">
+                        <button type="submit" class="btn btn-primary-custom py-2 w-100">Subscribe Newsletter</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                <p class="mb-2 mb-sm-0">&copy; 2026 FreshMarket Store. All Rights Reserved. Made for modern shoppers.</p>
+                <div class="d-flex gap-3">
+                    <a href="faq.html" class="text-muted">Privacy Policy</a>
+                    <a href="faq.html" class="text-muted">Terms of Service</a>
+                    <a href="faq.html" class="text-muted">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>

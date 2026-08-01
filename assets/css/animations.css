@@ -1,0 +1,122 @@
+/**
+ * Animations CSS
+ * Antigravity Online Grocery Store eCommerce Template
+ * Implements micro-animations, skeleton loaders, and GSAP styling hooks.
+ */
+
+/* Image Zoom on hover */
+.zoom-effect {
+    overflow: hidden;
+}
+.zoom-effect img {
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.zoom-effect:hover img {
+    transform: scale(1.06);
+}
+
+/* Micro-transitions for standard buttons */
+.btn-primary-custom, 
+.btn-secondary-custom, 
+.category-card, 
+.product-card, 
+.nav-link-custom, 
+.wishlist-btn-absolute, 
+.social-icon-btn {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Page entrance states for GSAP */
+.gsap-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+/* Skeleton Loading State (for dynamic content simulation) */
+.skeleton {
+    background: linear-gradient(90deg, #F1F5F9 25%, #E2E8F0 50%, #F1F5F9 75%);
+    background-size: 200% 100%;
+    animation: skeleton-loading 1.5s infinite;
+}
+html[data-theme="dark"] .skeleton {
+    background: linear-gradient(90deg, #1E293B 25%, #334155 50%, #1E293B 75%);
+    background-size: 200% 100%;
+}
+
+@keyframes skeleton-loading {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Float Animation for premium icons */
+.float-animation {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Fade in class */
+.fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Toast Notification Styles */
+.toast-container {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.custom-toast {
+    background-color: var(--color-surface);
+    color: var(--color-text-primary);
+    border-left: 4px solid var(--color-primary);
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.5rem;
+    margin-top: 0.5rem;
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    min-width: 280px;
+    animation: slideInLeft 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.custom-toast.error {
+    border-left-color: var(--color-highlight);
+}
+
+@keyframes slideInLeft {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

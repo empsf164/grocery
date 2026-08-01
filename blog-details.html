@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="description" content="In-depth cooking guides, salad bowl assembly tips, and nutritional details for organic foods.">
+    <title>Salad Bowls Recipes Guide - FreshMarket Blog</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- TOP INFO BAR -->
+    <div class="top-bar d-flex align-items-center">
+        <div class="container d-flex justify-content-between">
+            <div>
+                <span class="me-3 text-muted"><i class="bi bi-telephone-fill text-success me-1"></i> +1 (555) 234-5678</span>
+                <span class="text-muted"><i class="bi bi-geo-alt-fill text-success me-1"></i> 120 Organic Way, Fresh Valley</span>
+            </div>
+            <div>
+                <a href="faq.html" class="text-muted me-3">Help Center</a>
+                <a href="checkout.html" class="text-muted me-3">Track Order</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="header-main">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-xl-3 col-6 d-flex align-items-center">
+                    <a href="index.html" class="brand-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                </div>
+                <div class="col-xl-5 d-none d-xl-block">
+                    <nav class="d-flex justify-content-center gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom active">Blog</a>
+                        <a href="faq.html" class="nav-link-custom">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                    </nav>
+                </div>
+                <div class="col-xl-4 col-6 d-flex align-items-center justify-content-end gap-3">
+                    <form action="shop.html" class="search-form d-none d-sm-block flex-grow-1 max-width-250">
+                        <i class="bi bi-search search-icon"></i>
+                        <input type="text" placeholder="Search groceries...">
+                    </form>
+                    <button class="header-action-btn theme-toggle d-none d-xl-flex" aria-label="Toggle Theme">
+                        <i class="bi bi-moon-stars-fill text-muted"></i>
+                    </button>
+                    <a href="wishlist.html" class="header-action-btn d-none d-xl-flex " aria-label="View Wishlist">
+                        <i class="bi bi-heart"></i>
+                        <span class="badge-counter wishlist-count">0</span>
+                    </a>
+                    <a href="cart.html" class="header-action-btn d-none d-xl-flex " aria-label="View Shopping Cart">
+                        <i class="bi bi-cart3"></i>
+                        <span class="badge-counter cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="header-action-btn d-none d-xl-flex" aria-label="User Account">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                                        <button class="btn btn-outline-success d-xl-none d-flex align-items-center" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="bi bi-list fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="collapse d-xl-none mt-3" id="mobileMenu">
+                <div class="bg-surface p-3 border rounded">
+                    <form action="shop.html" class="search-form mb-3">
+                        <i class="bi bi-search search-icon"></i>
+                        <input type="text" placeholder="Search groceries...">
+                    </form>
+                    <nav class="d-flex flex-column gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom active">Blog</a>
+                        <a href="faq.html" class="nav-link-custom">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                    </nav>                    
+                    <!-- Mobile Action Icons Row -->
+                    <div class="d-flex justify-content-around py-3 mt-3 border-top">
+                        <button class="header-action-btn theme-toggle" aria-label="Toggle Theme">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                        <a href="wishlist.html" class="header-action-btn position-relative " aria-label="View Wishlist">
+                            <i class="bi bi-heart"></i>
+                            <span class="badge-counter wishlist-count">0</span>
+                        </a>
+                        <a href="cart.html" class="header-action-btn position-relative " aria-label="View Shopping Cart">
+                            <i class="bi bi-cart3"></i>
+                            <span class="badge-counter cart-count">0</span>
+                        </a>
+                        <a href="login.html" class="header-action-btn" aria-label="User Account">
+                            <i class="bi bi-person-circle"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS -->
+    <section class="page-banner">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="mb-0 fs-2">Article Details</h1>
+                <ul class="breadcrumb-custom">
+                    <li class="breadcrumb-custom-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-custom-item"><a href="blog.html">Blog</a></li>
+                    <li class="breadcrumb-custom-item active">10 Quick Summer Salad Bowls</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN READING CONTAINER -->
+    <main class="container py-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <!-- Post Header -->
+                <header class="mb-4">
+                    <span class="text-success fw-bold text-uppercase small">Recipes & Cooking</span>
+                    <h1 class="h1 mt-1 mb-3">10 Quick Summer Salad Bowls with Farm Fresh Produce</h1>
+                    <div class="d-flex gap-3 text-muted small border-bottom pb-3">
+                        <span><i class="bi bi-person me-1"></i> Chef Marcus</span>
+                        <span><i class="bi bi-calendar3 me-1"></i> Aug 1, 2026</span>
+                        <span><i class="bi bi-chat-left-text me-1"></i> 2 Comments</span>
+                    </div>
+                </header>
+
+                <!-- Featured Image -->
+                <div class="mb-4 border rounded overflow-hidden shadow-sm" style="max-height: 400px;">
+                    <img src="assets/images/blog/recipes.jpg" alt="Breakfast Salad Bowl" class="w-100" style="object-fit: cover; height: 100%;">
+                </div>
+
+                <!-- Article Content -->
+                <div class="article-body text-muted mb-5" style="font-size: 1.05rem; line-height: 1.8;">
+                    <p>Summer is the peak season for fresh harvesting. As the temperatures rise, our bodies naturally crave cooler, lighter meals rich in water, vitamins, and minerals. There is no better way to pack a nutrient-dense punch than by mixing custom organic salad bowls.</p>
+                    
+                    <p>The key to a premium restaurant-style salad bowl lies in the contrast of textures. Pairing soft leafy greens with crisp, crunchy elements transforms a simple salad into a premium dining experience.</p>
+                    
+                    <!-- Sourdough ingredients list that references e-commerce products -->
+                    <div class="p-4 border rounded bg-light mb-4 my-4">
+                        <h5 class="text-success mb-3"><i class="bi bi-basket me-2"></i> Featured Salad Recipe Ingredients</h5>
+                        <p class="small mb-3">You can buy all these ingredients direct from our catalog for express delivery:</p>
+                        <ul class="mb-0">
+                            <li class="mb-2">1 lb <a href="product-details.html" class="fw-bold text-success text-decoration-underline">Organic Honeycrisp Apples</a> (thinly sliced)</li>
+                            <li class="mb-2">1 bunch <a href="shop.html" class="fw-bold text-success text-decoration-underline">Fresh Organic Broccoli</a> (lightly steamed)</li>
+                            <li class="mb-2">1 pint <a href="shop.html" class="fw-bold text-success text-decoration-underline">Sweet Strawberries</a> (halved)</li>
+                            <li class="mb-2">Rustic toasted <a href="shop.html" class="fw-bold text-success text-decoration-underline">Stone Ground Sourdough Boule</a> croutons</li>
+                        </ul>
+                    </div>
+
+                    <blockquote class="border-start border-success border-4 ps-4 my-4 fs-5 font-italic text-dark">
+                        "Fresh organic soil gives crops a higher mineral content. When you eat local produce harvested within 48 hours, you can taste the raw sweetness immediately."
+                        <cite class="d-block fs-6 text-muted mt-2 fw-normal">— Farmer Pete, EcoFarm</cite>
+                    </blockquote>
+
+                    <p>Drizzle with raw apple cider vinegar and cold-pressed olive oil, season with a pinch of sea salt, and serve cold alongside fresh juices.</p>
+                </div>
+
+                <!-- Author Card -->
+                <div class="d-flex align-items-center gap-4 p-4 border rounded bg-surface shadow-sm mb-5">
+                    <i class="bi bi-person-circle text-success fs-1"></i>
+                    <div>
+                        <h5 class="mb-1 text-dark">Chef Marcus Thorne</h5>
+                        <p class="text-muted small mb-0">Marcus is a professional dietitian and former restaurant chef dedicated to writing healthy, easy recipes using whole organic foods.</p>
+                    </div>
+                </div>
+
+                <!-- Comments lists -->
+                <section class="mb-5 border-top pt-4">
+                    <h4 class="mb-4">Comments (2)</h4>
+                    
+                    <div class="d-flex gap-3 mb-4">
+                        <i class="bi bi-person-circle fs-2 text-muted"></i>
+                        <div>
+                            <h6 class="mb-1 text-dark">Clara Higgins <small class="text-muted ms-2">July 31, 2026</small></h6>
+                            <p class="text-muted small">Made the honeycrisp and strawberry salad recipe this afternoon. The sweet and tart flavor contrasts are perfect! Will definitely buy these apples again next week.</p>
+                        </div>
+                    </div>
+
+                    <!-- Add Comment Form -->
+                    <div class="bg-light p-4 rounded border mt-4">
+                        <h5>Leave a Reply</h5>
+                        <form onsubmit="event.preventDefault(); alert('Comment submitted for moderation!'); this.reset();">
+                            <div class="mb-3">
+                                <label for="comment-msg" class="form-label small text-muted">Comment:</label>
+                                <textarea class="form-control" id="comment-msg" rows="3" required placeholder="Write your reply..."></textarea>
+                            </div>
+                            <div class="row g-2 mb-3">
+                                <div class="col">
+                                    <label for="comment-name" class="form-label small text-muted">Name:</label>
+                                    <input type="text" class="form-control" id="comment-name" required>
+                                </div>
+                                <div class="col">
+                                    <label for="comment-email" class="form-label small text-muted">Email:</label>
+                                    <input type="email" class="form-control" id="comment-email" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom px-4 py-2">Post Comment</button>
+                        </form>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+        <!-- FOOTER -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Column 1: Story -->
+                <div class="col-lg-3 col-md-6">
+                    <a href="index.html" class="footer-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                    <p class="footer-desc">Premium quality grocery store delivering the finest local produce, organic farm selections, artisan dairy, and everyday home needs right to your doorstep.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Categories -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Shop Categories</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="shop.html">Fresh Fruits & Vegetables</a></li>
+                        <li><a href="shop.html">Organic Farm Boxes</a></li>
+                        <li><a href="shop.html">Milk, butter & Dairy</a></li>
+                        <li><a href="shop.html">Breads & Artisan Sourdough</a></li>
+                        <li><a href="shop.html">Cold Juices & Beverages</a></li>
+                        <li><a href="shop.html">Pantry Essentials & Snacks</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Customer Support -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Customer Support</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="faq.html">FAQ Accordion Help</a></li>
+                        <li><a href="contact.html">Store Locations Map</a></li>
+                        <li><a href="checkout.html">Track Shipping Status</a></li>
+                        <li><a href="about.html">About Quality Standards</a></li>
+                        <li><a href="faq.html">Returns & Replacement Policy</a></li>
+                        <li><a href="faq.html">Safe Payment Methods</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Our Newsletter</h5>
+                    <p class="footer-desc">Subscribe to get seasonal organic updates, exclusive discount coupons, and farm news.</p>
+                    <form onsubmit="event.preventDefault(); alert('Subscribed successfully!');" class="d-flex flex-column gap-2">
+                        <input type="email" class="form-control py-2 px-3" placeholder="Your Email Address" required style="border-radius: var(--radius-sm); font-size: 0.9rem;">
+                        <button type="submit" class="btn btn-primary-custom py-2 w-100">Subscribe Newsletter</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                <p class="mb-2 mb-sm-0">&copy; 2026 FreshMarket Store. All Rights Reserved. Made for modern shoppers.</p>
+                <div class="d-flex gap-3">
+                    <a href="faq.html" class="text-muted">Privacy Policy</a>
+                    <a href="faq.html" class="text-muted">Terms of Service</a>
+                    <a href="faq.html" class="text-muted">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>

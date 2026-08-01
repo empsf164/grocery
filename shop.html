@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="description" content="Shop fresh organic fruits, vegetables, bread, dairy, juices, and household essentials on FreshMarket. Fast, secure checkout.">
+    <title>Shop Grocery Catalog - FreshMarket</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- TOP INFO BAR -->
+    <div class="top-bar d-flex align-items-center">
+        <div class="container d-flex justify-content-between">
+            <div>
+                <span class="me-3 text-muted"><i class="bi bi-telephone-fill text-success me-1"></i> +1 (555) 234-5678</span>
+                <span class="text-muted"><i class="bi bi-geo-alt-fill text-success me-1"></i> 120 Organic Way, Fresh Valley</span>
+            </div>
+            <div>
+                <a href="faq.html" class="text-muted me-3">Help Center</a>
+                <a href="checkout.html" class="text-muted me-3">Track Order</a>
+                <span class="text-muted">Freshness Guaranteed 100%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER / NAVIGATION -->
+    <header class="header-main">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-xl-3 col-6 d-flex align-items-center">
+                    <a href="index.html" class="brand-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                </div>
+                <div class="col-xl-5 d-none d-xl-block">
+                    <nav class="d-flex justify-content-center gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom active">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom">Blog</a>
+                        <a href="faq.html" class="nav-link-custom">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                    </nav>
+                </div>
+                <div class="col-xl-4 col-6 d-flex align-items-center justify-content-end gap-3">
+                    <form action="shop.html" class="search-form d-none d-sm-block flex-grow-1 max-width-250">
+                        <i class="bi bi-search search-icon"></i>
+                        <input type="text" placeholder="Search groceries...">
+                    </form>
+                    <button class="header-action-btn theme-toggle d-none d-xl-flex" aria-label="Toggle Theme">
+                        <i class="bi bi-moon-stars-fill text-muted"></i>
+                    </button>
+                    <a href="wishlist.html" class="header-action-btn d-none d-xl-flex " aria-label="View Wishlist">
+                        <i class="bi bi-heart"></i>
+                        <span class="badge-counter wishlist-count">0</span>
+                    </a>
+                    <a href="cart.html" class="header-action-btn d-none d-xl-flex " aria-label="View Shopping Cart">
+                        <i class="bi bi-cart3"></i>
+                        <span class="badge-counter cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="header-action-btn d-none d-xl-flex" aria-label="User Account">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                                        <button class="btn btn-outline-success d-xl-none d-flex align-items-center" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="bi bi-list fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="collapse d-xl-none mt-3" id="mobileMenu">
+                <div class="bg-surface p-3 border rounded">
+                    <form action="shop.html" class="search-form mb-3">
+                        <i class="bi bi-search search-icon"></i>
+                        <input type="text" placeholder="Search groceries...">
+                    </form>
+                    <nav class="d-flex flex-column gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom active">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom">Blog</a>
+                        <a href="faq.html" class="nav-link-custom">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                                            </nav>
+                    
+                    <!-- Mobile Action Icons Row -->
+                    <div class="d-flex justify-content-around py-3 mt-3 border-top">
+                        <button class="header-action-btn theme-toggle" aria-label="Toggle Theme">
+                            <i class="bi bi-moon-stars-fill"></i>
+                        </button>
+                        <a href="wishlist.html" class="header-action-btn position-relative" aria-label="View Wishlist">
+                            <i class="bi bi-heart"></i>
+                            <span class="badge-counter wishlist-count">0</span>
+                        </a>
+                        <a href="cart.html" class="header-action-btn position-relative" aria-label="View Shopping Cart">
+                            <i class="bi bi-cart3"></i>
+                            <span class="badge-counter cart-count">0</span>
+                        </a>
+                        <a href="login.html" class="header-action-btn" aria-label="User Account">
+                            <i class="bi bi-person-circle"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS & PAGE BANNER -->
+    <section class="page-banner text-center">
+        <div class="container">
+            <h1 class="mb-2 fs-2">Product Catalog</h1>
+            <ul class="breadcrumb-custom justify-content-center">
+                <li class="breadcrumb-custom-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-custom-item active">Shop</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SHOP CONTAINER -->
+    <main class="container py-4">
+        <div class="row">
+            <!-- Filter Sidebar (Col 3) -->
+            <aside class="col-lg-3">
+                <form id="shop-filters-form">
+                    <!-- Categories Widget -->
+                    <div class="filter-widget">
+                        <h4 class="filter-widget-title">Categories</h4>
+                        <label class="custom-control">
+                            <input type="checkbox" name="category-filter" value="fruits">
+                            <span>Fresh Fruits</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="checkbox" name="category-filter" value="vegetables">
+                            <span>Vegetables</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="checkbox" name="category-filter" value="dairy">
+                            <span>Dairy & Cheese</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="checkbox" name="category-filter" value="bakery">
+                            <span>Fresh Bakery</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="checkbox" name="category-filter" value="beverages">
+                            <span>Beverages & Juice</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="checkbox" name="category-filter" value="snacks">
+                            <span>Cookies & Snacks</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="checkbox" name="category-filter" value="household">
+                            <span>Household Items</span>
+                        </label>
+                    </div>
+
+                    <!-- Price Filter Widget -->
+                    <div class="filter-widget">
+                        <h4 class="filter-widget-title">Price Range</h4>
+                        <input type="range" class="form-range" min="1" max="15" step="0.5" id="filter-price-range" value="15">
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <span class="small text-muted">Max Price:</span>
+                            <span id="filter-price-val" class="fw-bold text-success">$15.00</span>
+                        </div>
+                    </div>
+
+                    <!-- Brand Widget -->
+                    <div class="filter-widget">
+                        <h4 class="filter-widget-title">Brand / Farm</h4>
+                        <label class="custom-control">
+                            <input type="checkbox" name="brand-filter" value="organic">
+                            <span>EcoFarm Organic</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="checkbox" name="brand-filter" value="local">
+                            <span>Local Valley Farms</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="checkbox" name="brand-filter" value="bakery">
+                            <span>DailyGrain Bakery</span>
+                        </label>
+                    </div>
+
+                    <button type="reset" class="btn btn-outline-success w-100 py-2 mt-2" onclick="setTimeout(filterShopCatalog, 50)">Reset Filters</button>
+                </form>
+            </aside>
+
+            <!-- Catalog Products (Col 9) -->
+            <section class="col-lg-9">
+                <!-- Toolbar grid / list -->
+                <div class="d-flex justify-content-between align-items-center bg-surface border rounded p-3 mb-4 shadow-sm">
+                    <div class="text-muted small">
+                        Showing all <span class="fw-bold text-dark">20</span> organic results
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-light btn-sm border active" id="layout-grid-btn"><i class="bi bi-grid-3x3-gap-fill"></i></button>
+                            <button class="btn btn-light btn-sm border" id="layout-list-btn"><i class="bi bi-list-task"></i></button>
+                        </div>
+                        <select class="form-select form-select-sm" style="width: auto;" aria-label="Sort products">
+                            <option selected>Default Sorting</option>
+                            <option value="1">Price: Low to High</option>
+                            <option value="2">Price: High to Low</option>
+                            <option value="3">Top Rated</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Products Catalog Grid -->
+                <div class="product-grid" id="shop-catalog-grid">
+                    <!-- Product 1: Apple -->
+                    <div class="product-card" data-category="fruits" data-brand="organic" data-price="3.99">
+                        <span class="product-badge organic">Organic</span>
+                        <button class="wishlist-btn-absolute" data-id="1" data-name="Crisp Honeycrisp Apples" data-price="3.99" data-image="assets/images/products/apple.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/apple.jpg" alt="Honeycrisp Apples">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Fruits</span>
+                            <h5 class="product-title"><a href="product-details.html">Crisp Honeycrisp Apples</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(48)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$3.99</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="1" data-name="Crisp Honeycrisp Apples" data-price="3.99" data-image="assets/images/products/apple.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2: Broccoli -->
+                    <div class="product-card" data-category="vegetables" data-brand="organic" data-price="2.49">
+                        <span class="product-badge organic">Organic</span>
+                        <button class="wishlist-btn-absolute" data-id="2" data-name="Fresh Organic Broccoli" data-price="2.49" data-image="assets/images/products/broccoli.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/broccoli.jpg" alt="Organic Broccoli">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Vegetables</span>
+                            <h5 class="product-title"><a href="product-details.html">Fresh Organic Broccoli Crowns</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span>(35)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$2.49</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="2" data-name="Fresh Organic Broccoli" data-price="2.49" data-image="assets/images/products/broccoli.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3: Strawberries -->
+                    <div class="product-card" data-category="fruits" data-brand="organic" data-price="4.99">
+                        <span class="product-badge sale">Sale</span>
+                        <button class="wishlist-btn-absolute" data-id="3" data-name="Sweet Organic Strawberries" data-price="4.99" data-image="assets/images/products/strawberry.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/strawberry.jpg" alt="Organic Strawberries">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Fruits</span>
+                            <h5 class="product-title"><a href="product-details.html">Sweet Organic Strawberries 1lb</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(64)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$4.99</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="3" data-name="Sweet Organic Strawberries" data-price="4.99" data-image="assets/images/products/strawberry.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4: Bread -->
+                    <div class="product-card" data-category="bakery" data-brand="bakery" data-price="5.49">
+                        <button class="wishlist-btn-absolute" data-id="4" data-name="Stone Ground Sourdough" data-price="5.49" data-image="assets/images/products/bread.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/bread.jpg" alt="Sourdough Bread">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Bakery</span>
+                            <h5 class="product-title"><a href="product-details.html">Stone Ground Sourdough Boule</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <span>(29)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$5.49</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="4" data-name="Stone Ground Sourdough" data-price="5.49" data-image="assets/images/products/bread.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5: Milk -->
+                    <div class="product-card" data-category="dairy" data-brand="local" data-price="2.99">
+                        <button class="wishlist-btn-absolute" data-id="5" data-name="Whole Milk Jug 1gal" data-price="2.99" data-image="assets/images/products/milk.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/milk.jpg" alt="Whole Milk">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Dairy & Eggs</span>
+                            <h5 class="product-title"><a href="product-details.html">Farm-Fresh Creamy Whole Milk 1gal</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(110)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$2.99</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="5" data-name="Whole Milk Jug 1gal" data-price="2.99" data-image="assets/images/products/milk.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6: Orange Juice -->
+                    <div class="product-card" data-category="beverages" data-brand="organic" data-price="3.49">
+                        <button class="wishlist-btn-absolute" data-id="6" data-name="100% Orange Juice" data-price="3.49" data-image="assets/images/products/orange-juice.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/orange-juice.jpg" alt="Orange Juice">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Beverages</span>
+                            <h5 class="product-title"><a href="product-details.html">100% Pure Pressed Orange Juice</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span>(54)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$3.49</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="6" data-name="100% Orange Juice" data-price="3.49" data-image="assets/images/products/orange-juice.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 7: Cookies -->
+                    <div class="product-card" data-category="snacks" data-brand="local" data-price="4.25">
+                        <button class="wishlist-btn-absolute" data-id="7" data-name="Choco Cookies" data-price="4.25" data-image="assets/images/products/cookie.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/cookie.jpg" alt="Cookies">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Snacks</span>
+                            <h5 class="product-title"><a href="product-details.html">Gourmet Double Chocolate Chip Cookies</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <span>(87)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$4.25</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="7" data-name="Choco Cookies" data-price="4.25" data-image="assets/images/products/cookie.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 8: Bananas -->
+                    <div class="product-card" data-category="fruits" data-brand="organic" data-price="1.89">
+                        <button class="wishlist-btn-absolute" data-id="8" data-name="Organic Bananas Bunch" data-price="1.89" data-image="assets/images/products/banana.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/banana.jpg" alt="Bananas">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Fruits</span>
+                            <h5 class="product-title"><a href="product-details.html">Fresh Organic Bananas (Bunch)</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(142)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$1.89</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="8" data-name="Organic Bananas Bunch" data-price="1.89" data-image="assets/images/products/banana.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 9: Cleaner -->
+                    <div class="product-card" data-category="household" data-brand="local" data-price="6.99">
+                        <button class="wishlist-btn-absolute" data-id="9" data-name="Eco Surface Cleaner" data-price="6.99" data-image="assets/images/products/cleaner.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/cleaner.jpg" alt="Eco Cleaner">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Household</span>
+                            <h5 class="product-title"><a href="product-details.html">Eco-Friendly Multi-Surface Spray</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <span>(18)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$6.99</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="9" data-name="Eco Surface Cleaner" data-price="6.99" data-image="assets/images/products/cleaner.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 10: Cheese -->
+                    <div class="product-card" data-category="dairy" data-brand="local" data-price="6.49">
+                        <button class="wishlist-btn-absolute" data-id="10" data-name="Creamy Cheddar Cheese" data-price="6.49" data-image="assets/images/products/cheese.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/cheese.jpg" alt="Cheddar Cheese">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Dairy & Eggs</span>
+                            <h5 class="product-title"><a href="product-details.html">Artisanal Sharp Creamy Cheddar Cheese</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(41)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$6.49</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="10" data-name="Creamy Cheddar Cheese" data-price="6.49" data-image="assets/images/products/cheese.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 11: Tomatoes -->
+                    <div class="product-card" data-category="vegetables" data-brand="organic" data-price="2.99">
+                        <span class="product-badge organic">Organic</span>
+                        <button class="wishlist-btn-absolute" data-id="11" data-name="Fresh Red Tomatoes" data-price="2.99" data-image="assets/images/products/tomato.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/tomato.jpg" alt="Red Tomatoes">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Vegetables</span>
+                            <h5 class="product-title"><a href="product-details.html">Farm-Fresh Vine-Ripened Red Tomatoes</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <span>(78)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$2.99</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="11" data-name="Fresh Red Tomatoes" data-price="2.99" data-image="assets/images/products/tomato.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 12: Eggs -->
+                    <div class="product-card" data-category="dairy" data-brand="local" data-price="3.89">
+                        <button class="wishlist-btn-absolute" data-id="12" data-name="Brown Farm Eggs" data-price="3.89" data-image="assets/images/products/eggs.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/eggs.jpg" alt="Farm Eggs">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Dairy & Eggs</span>
+                            <h5 class="product-title"><a href="product-details.html">Pasture-Raised Brown Farm Eggs (12pk)</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(156)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$3.89</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="12" data-name="Brown Farm Eggs" data-price="3.89" data-image="assets/images/products/eggs.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 13: Grapes -->
+                    <div class="product-card" data-category="fruits" data-brand="organic" data-price="4.50">
+                        <span class="product-badge organic">Organic</span>
+                        <button class="wishlist-btn-absolute" data-id="13" data-name="Sweet Grapes" data-price="4.50" data-image="assets/images/products/grapes.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/grapes.jpg" alt="Sweet Grapes">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Fruits</span>
+                            <h5 class="product-title"><a href="product-details.html">Sweet Seedless Organic Grapes bunch</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span>(92)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$4.50</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="13" data-name="Sweet Grapes" data-price="4.50" data-image="assets/images/products/grapes.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 14: Carrots -->
+                    <div class="product-card" data-category="vegetables" data-brand="organic" data-price="1.99">
+                        <span class="product-badge organic">Organic</span>
+                        <button class="wishlist-btn-absolute" data-id="14" data-name="Fresh Carrots" data-price="1.99" data-image="assets/images/products/carrot.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/carrot.jpg" alt="Carrots">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Vegetables</span>
+                            <h5 class="product-title"><a href="product-details.html">Crispy Harvest Sweet Carrots (1lb bag)</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <span>(61)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$1.99</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="14" data-name="Fresh Carrots" data-price="1.99" data-image="assets/images/products/carrot.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 15: Yogurt -->
+                    <div class="product-card" data-category="dairy" data-brand="organic" data-price="3.25">
+                        <span class="product-badge organic">Organic</span>
+                        <button class="wishlist-btn-absolute" data-id="15" data-name="Organic Greek Yogurt" data-price="3.25" data-image="assets/images/products/yogurt.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/yogurt.jpg" alt="Yogurt">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Dairy & Eggs</span>
+                            <h5 class="product-title"><a href="product-details.html">USDA Organic Plain Greek Yogurt Tub</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(108)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$3.25</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="15" data-name="Organic Greek Yogurt" data-price="3.25" data-image="assets/images/products/yogurt.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 16: Croissants -->
+                    <div class="product-card" data-category="bakery" data-brand="bakery" data-price="4.99">
+                        <button class="wishlist-btn-absolute" data-id="16" data-name="Buttery Croissants" data-price="4.99" data-image="assets/images/products/croissant.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/croissant.jpg" alt="Croissants">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Bakery</span>
+                            <h5 class="product-title"><a href="product-details.html">Flaky Baked Buttery Croissants (4pk)</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span>(74)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$4.99</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="16" data-name="Buttery Croissants" data-price="4.99" data-image="assets/images/products/croissant.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 17: Detergent -->
+                    <div class="product-card" data-category="household" data-brand="local" data-price="8.99">
+                        <button class="wishlist-btn-absolute" data-id="17" data-name="Laundry Detergent" data-price="8.99" data-image="assets/images/products/detergent.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/detergent.jpg" alt="Laundry Detergent">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Household</span>
+                            <h5 class="product-title"><a href="product-details.html">Eco Laundry Detergent Lavender Fresh</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <span>(31)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$8.99</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="17" data-name="Laundry Detergent" data-price="8.99" data-image="assets/images/products/detergent.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 18: Avocado -->
+                    <div class="product-card" data-category="fruits" data-brand="organic" data-price="3.49">
+                        <span class="product-badge organic">Organic</span>
+                        <button class="wishlist-btn-absolute" data-id="18" data-name="Organic Haas Avocados" data-price="3.49" data-image="assets/images/products/avocado.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/avocado.jpg" alt="Avocados">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Fruits</span>
+                            <h5 class="product-title"><a href="product-details.html">Creamy Organic Haas Avocados (3pk)</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(129)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$3.49</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="18" data-name="Organic Haas Avocados" data-price="3.49" data-image="assets/images/products/avocado.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 19: Potatoes -->
+                    <div class="product-card" data-category="vegetables" data-brand="local" data-price="2.25">
+                        <button class="wishlist-btn-absolute" data-id="19" data-name="Russet Potatoes Bag" data-price="2.25" data-image="assets/images/products/potato.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/potato.jpg" alt="Potatoes">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Vegetables</span>
+                            <h5 class="product-title"><a href="product-details.html">Fresh Russet Potatoes (5lb bag)</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                                <span>(84)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$2.25</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="19" data-name="Russet Potatoes Bag" data-price="2.25" data-image="assets/images/products/potato.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 20: Baby Spinach -->
+                    <div class="product-card" data-category="vegetables" data-brand="organic" data-price="2.79">
+                        <span class="product-badge organic">Organic</span>
+                        <button class="wishlist-btn-absolute" data-id="20" data-name="Organic Baby Spinach" data-price="2.79" data-image="assets/images/products/spinach.jpg">
+                            <i class="bi bi-heart"></i>
+                        </button>
+                        <div class="product-image-wrapper">
+                            <img src="assets/images/products/spinach.jpg" alt="Baby Spinach">
+                        </div>
+                        <div class="product-info-wrapper">
+                            <span class="product-category-tag">Vegetables</span>
+                            <h5 class="product-title"><a href="product-details.html">Fresh Organic Crisp Baby Spinach Tub</a></h5>
+                            <div class="product-rating">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span>(113)</span>
+                            </div>
+                            <div class="product-bottom-bar">
+                                <div class="product-price-container">
+                                    <span class="current-price">$2.79</span>
+                                </div>
+                                <button class="btn-add-to-cart" data-id="20" data-name="Organic Baby Spinach" data-price="2.79" data-image="assets/images/products/spinach.jpg">
+                                    <i class="bi bi-cart-plus-fill"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination UI -->
+                <div class="d-flex justify-content-center mt-5">
+                    <nav aria-label="Page navigation">
+                        <ul class="pagination gap-2 border-0">
+                            <li class="page-item disabled"><a class="page-link rounded-circle border d-flex align-items-center justify-content-center" href="#" style="width:40px; height:40px;"><i class="bi bi-chevron-left"></i></a></li>
+                            <li class="page-item active"><a class="page-link rounded-circle border d-flex align-items-center justify-content-center" href="#" style="width:40px; height:40px; background-color: var(--color-primary); border-color: var(--color-primary);">1</a></li>
+                            <li class="page-item"><a class="page-link rounded-circle border d-flex align-items-center justify-content-center text-dark" href="#" style="width:40px; height:40px;">2</a></li>
+                            <li class="page-item"><a class="page-link rounded-circle border d-flex align-items-center justify-content-center text-dark" href="#" style="width:40px; height:40px;">3</a></li>
+                            <li class="page-item"><a class="page-link rounded-circle border d-flex align-items-center justify-content-center text-dark" href="#" style="width:40px; height:40px;"><i class="bi bi-chevron-right"></i></a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </section>
+        </div>
+    </main>
+
+        <!-- FOOTER -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Column 1: Story -->
+                <div class="col-lg-3 col-md-6">
+                    <a href="index.html" class="footer-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                    <p class="footer-desc">Premium quality grocery store delivering the finest local produce, organic farm selections, artisan dairy, and everyday home needs right to your doorstep.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Categories -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Shop Categories</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="shop.html">Fresh Fruits & Vegetables</a></li>
+                        <li><a href="shop.html">Organic Farm Boxes</a></li>
+                        <li><a href="shop.html">Milk, butter & Dairy</a></li>
+                        <li><a href="shop.html">Breads & Artisan Sourdough</a></li>
+                        <li><a href="shop.html">Cold Juices & Beverages</a></li>
+                        <li><a href="shop.html">Pantry Essentials & Snacks</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Customer Support -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Customer Support</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="faq.html">FAQ Accordion Help</a></li>
+                        <li><a href="contact.html">Store Locations Map</a></li>
+                        <li><a href="checkout.html">Track Shipping Status</a></li>
+                        <li><a href="about.html">About Quality Standards</a></li>
+                        <li><a href="faq.html">Returns & Replacement Policy</a></li>
+                        <li><a href="faq.html">Safe Payment Methods</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Our Newsletter</h5>
+                    <p class="footer-desc">Subscribe to get seasonal organic updates, exclusive discount coupons, and farm news.</p>
+                    <form onsubmit="event.preventDefault(); alert('Subscribed successfully!');" class="d-flex flex-column gap-2">
+                        <input type="email" class="form-control py-2 px-3" placeholder="Your Email Address" required style="border-radius: var(--radius-sm); font-size: 0.9rem;">
+                        <button type="submit" class="btn btn-primary-custom py-2 w-100">Subscribe Newsletter</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                <p class="mb-2 mb-sm-0">&copy; 2026 FreshMarket Store. All Rights Reserved. Made for modern shoppers.</p>
+                <div class="d-flex gap-3">
+                    <a href="faq.html" class="text-muted">Privacy Policy</a>
+                    <a href="faq.html" class="text-muted">Terms of Service</a>
+                    <a href="faq.html" class="text-muted">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script>
+        // Simple Grid vs List view toggle mockup inside shop page
+        const gridBtn = document.getElementById('layout-grid-btn');
+        const listBtn = document.getElementById('layout-list-btn');
+        const catalogGrid = document.getElementById('shop-catalog-grid');
+
+        if (gridBtn && listBtn && catalogGrid) {
+            gridBtn.addEventListener('click', () => {
+                gridBtn.classList.add('active');
+                listBtn.classList.remove('active');
+                catalogGrid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(250px, 1fr))';
+                catalogGrid.querySelectorAll('.product-card').forEach(card => {
+                    card.style.flexDirection = 'column';
+                    card.querySelector('.product-bottom-bar').style.borderTop = '1px dashed var(--color-border)';
+                });
+            });
+
+            listBtn.addEventListener('click', () => {
+                listBtn.classList.add('active');
+                gridBtn.classList.remove('active');
+                catalogGrid.style.gridTemplateColumns = '1fr';
+                catalogGrid.querySelectorAll('.product-card').forEach(card => {
+                    card.style.flexDirection = 'row';
+                    card.querySelector('.product-bottom-bar').style.borderTop = 'none';
+                });
+            });
+        }
+    </script>
+</body>
+</html>

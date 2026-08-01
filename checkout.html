@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="description" content="Securely complete your organic grocery order. Choose delivery slots, select payments methods, and trace shipping.">
+    <title>Secure Checkout - FreshMarket</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- TOP INFO BAR -->
+    <div class="top-bar d-flex align-items-center">
+        <div class="container d-flex justify-content-between">
+            <div>
+                <span class="me-3 text-muted"><i class="bi bi-telephone-fill text-success me-1"></i> +1 (555) 234-5678</span>
+                <span class="text-muted"><i class="bi bi-geo-alt-fill text-success me-1"></i> 120 Organic Way, Fresh Valley</span>
+            </div>
+            <div>
+                <a href="faq.html" class="text-muted me-3">Help Center</a>
+                <a href="#" class="text-muted me-3">Secure Site</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="header-main">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-xl-3 col-6 d-flex align-items-center">
+                    <a href="index.html" class="brand-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                </div>
+                <div class="col-xl-5 d-none d-xl-block">
+                    <nav class="d-flex justify-content-center gap-2">
+                        <a href="index.html" class="nav-link-custom">Home</a>
+                        <a href="shop.html" class="nav-link-custom">Shop</a>
+                        <a href="about.html" class="nav-link-custom">About</a>
+                        <a href="blog.html" class="nav-link-custom">Blog</a>
+                        <a href="faq.html" class="nav-link-custom">FAQ</a>
+                        <a href="contact.html" class="nav-link-custom">Contact</a>
+                    </nav>
+                </div>
+                <div class="col-xl-4 col-6 d-flex align-items-center justify-content-end gap-3">
+                                        <button class="header-action-btn theme-toggle d-none d-xl-flex" aria-label="Toggle Theme">
+                        <i class="bi bi-moon-stars-fill text-muted"></i>
+                    </button>
+                    <a href="wishlist.html" class="header-action-btn d-none d-xl-flex" aria-label="View Wishlist">
+                        <i class="bi bi-heart"></i>
+                        <span class="badge-counter wishlist-count">0</span>
+                    </a>
+                    <a href="cart.html" class="header-action-btn d-none d-xl-flex" aria-label="View Shopping Cart">
+                        <i class="bi bi-cart3"></i>
+                        <span class="badge-counter cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="header-action-btn d-none d-xl-flex" aria-label="User Account">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                    <span class="d-flex align-items-center gap-1 text-success fw-bold small"><i class="bi bi-shield-lock-fill"></i> SSL Secure</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- BREADCRUMBS -->
+    <section class="page-banner">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="mb-0 fs-2">Checkout Delivery</h1>
+                <ul class="breadcrumb-custom">
+                    <li class="breadcrumb-custom-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-custom-item"><a href="cart.html">Cart</a></li>
+                    <li class="breadcrumb-custom-item active">Checkout</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHECKOUT WRAPPER -->
+    <main class="container py-4">
+        <form onsubmit="event.preventDefault(); document.getElementById('order-success-modal').classList.remove('d-none');" class="row g-5">
+            <!-- Checkout Form details (Col 8) -->
+            <div class="col-lg-8">
+                <!-- Step 1: Billing -->
+                <div class="card p-4 border rounded bg-surface shadow-sm mb-4">
+                    <h4 class="mb-4 text-success"><i class="bi bi-person-fill-check me-2"></i> 1. Delivery & Billing Info</h4>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <label for="bill-fname" class="form-label small text-muted">First Name</label>
+                            <input type="text" class="form-control" id="bill-fname" required placeholder="First name">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bill-lname" class="form-label small text-muted">Last Name</label>
+                            <input type="text" class="form-control" id="bill-lname" required placeholder="Last name">
+                        </div>
+                        <div class="col-12">
+                            <label for="bill-addr" class="form-label small text-muted">Street Address</label>
+                            <input type="text" class="form-control" id="bill-addr" required placeholder="Apartment, suite, unit, or street name">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bill-city" class="form-label small text-muted">City</label>
+                            <input type="text" class="form-control" id="bill-city" required placeholder="City">
+                        </div>
+                        <div class="col-md-3">
+                            <label for="bill-state" class="form-label small text-muted">State</label>
+                            <input type="text" class="form-control" id="bill-state" required placeholder="State">
+                        </div>
+                        <div class="col-md-3">
+                            <label for="bill-zip" class="form-label small text-muted">ZIP Code</label>
+                            <input type="text" class="form-control" id="bill-zip" required placeholder="Zip Code">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bill-phone" class="form-label small text-muted">Phone Number</label>
+                            <input type="tel" class="form-control" id="bill-phone" required placeholder="Phone number">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="bill-email" class="form-label small text-muted">Email Address</label>
+                            <input type="email" class="form-control" id="bill-email" required placeholder="Email address">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Schedule Selector -->
+                <div class="card p-4 border rounded bg-surface shadow-sm mb-4">
+                    <h4 class="mb-4 text-success"><i class="bi bi-clock-history me-2"></i> 2. Delivery Time Schedule Selector</h4>
+                    <p class="text-muted small">Choose a convenient date and time range for our refrigerated truck dispatch.</p>
+                    
+                    <div class="delivery-schedule-grid">
+                        <div class="delivery-schedule-card active">
+                            <span class="delivery-date fw-bold d-block text-success">Today, Aug 1</span>
+                            <span class="delivery-time small text-muted">4pm - 8pm</span>
+                        </div>
+                        <div class="delivery-schedule-card">
+                            <span class="delivery-date fw-bold d-block text-success">Sunday, Aug 2</span>
+                            <span class="delivery-time small text-muted">8am - 12pm</span>
+                        </div>
+                        <div class="delivery-schedule-card">
+                            <span class="delivery-date fw-bold d-block text-success">Sunday, Aug 2</span>
+                            <span class="delivery-time small text-muted">12pm - 4pm</span>
+                        </div>
+                        <div class="delivery-schedule-card">
+                            <span class="delivery-date fw-bold d-block text-success">Sunday, Aug 2</span>
+                            <span class="delivery-time small text-muted">4pm - 8pm</span>
+                        </div>
+                        <div class="delivery-schedule-card">
+                            <span class="delivery-date fw-bold d-block text-success">Monday, Aug 3</span>
+                            <span class="delivery-time small text-muted">8am - 12pm</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Payment Method -->
+                <div class="card p-4 border rounded bg-surface shadow-sm">
+                    <h4 class="mb-4 text-success"><i class="bi bi-wallet2 me-2"></i> 3. Secure Payment Method</h4>
+                    
+                    <div class="mb-3">
+                        <label class="custom-control">
+                            <input type="radio" name="payment-method" checked onclick="document.getElementById('card-fields').classList.remove('d-none')">
+                            <span class="fw-bold"><i class="bi bi-credit-card-2-front text-success me-1"></i> Credit / Debit Card</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="radio" name="payment-method" onclick="document.getElementById('card-fields').classList.add('d-none')">
+                            <span class="fw-bold"><i class="bi bi-paypal text-primary me-1"></i> PayPal Express</span>
+                        </label>
+                        <label class="custom-control">
+                            <input type="radio" name="payment-method" onclick="document.getElementById('card-fields').classList.add('d-none')">
+                            <span class="fw-bold"><i class="bi bi-cash-coin text-warning me-1"></i> Cash on Delivery (COD)</span>
+                        </label>
+                    </div>
+
+                    <!-- Credit card inputs -->
+                    <div id="card-fields" class="row g-3 mt-2 border-top pt-3">
+                        <div class="col-12">
+                            <label for="card-num" class="form-label small text-muted">Card Number</label>
+                            <input type="text" class="form-control" id="card-num" placeholder="XXXX-XXXX-XXXX-XXXX">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="card-expiry" class="form-label small text-muted">Expiry Date</label>
+                            <input type="text" class="form-control" id="card-expiry" placeholder="MM/YY">
+                        </div>
+                        <div class="col-md-6">
+                            <label for="card-cvv" class="form-label small text-muted">CVV / Security Code</label>
+                            <input type="text" class="form-control" id="card-cvv" placeholder="XXX">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Summary Order Sidebar (Col 4) -->
+            <div class="col-lg-4">
+                <div class="card p-4 border rounded bg-surface shadow-sm mb-4">
+                    <h5 class="mb-3 border-bottom pb-2">Your Order</h5>
+                    
+                    <div id="checkout-items-list" class="mb-3">
+                        <!-- Mock checkout list -->
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted small">1x Crisp Honeycrisp Apples</span>
+                            <span class="fw-bold small">$3.99</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted small">1x Fresh Organic Broccoli</span>
+                            <span class="fw-bold small">$2.49</span>
+                        </div>
+                    </div>
+
+                    <hr>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted small">Subtotal:</span>
+                        <span class="fw-bold small" id="checkout-subtotal">$6.48</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted small">Sales Tax (8%):</span>
+                        <span class="fw-bold small" id="checkout-tax">$0.52</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2">
+                        <span class="text-muted small">Refrigerated Shipping:</span>
+                        <span class="text-success fw-bold small">FREE</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-3 border-top pt-2">
+                        <span class="text-muted small">Scheduled Dispatch:</span>
+                        <span class="fw-bold small text-success" id="checkout-summary-delivery-date">Today, Aug 1 (4pm - 8pm)</span>
+                    </div>
+                    <hr>
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <span class="h5 mb-0">Total Due:</span>
+                        <span class="h4 mb-0 text-success fw-extrabold" id="checkout-total">$7.00</span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary-custom w-100 py-3 fw-bold text-center"><i class="bi bi-shield-lock-fill me-2"></i> Place Secure Order</button>
+                </div>
+
+                <!-- Secure Badges -->
+                <div class="text-center p-3 border rounded bg-light">
+                    <div class="d-flex justify-content-center gap-3 mb-2 text-muted fs-4">
+                        <i class="bi bi-shield-fill-check" title="SSL Protected"></i>
+                        <i class="bi bi-credit-card" title="PCI Compliant"></i>
+                        <i class="bi bi-lock-fill" title="Secure Payment"></i>
+                    </div>
+                    <span class="text-muted small d-block">Your credentials are fully encrypted and securely validated.</span>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <!-- SUCCESS POPUP MODAL (HIDDEN BY DEFAULT) -->
+    <div id="order-success-modal" class="d-none position-fixed top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center bg-dark bg-opacity-75" style="z-index: 1050;">
+        <div class="bg-surface p-5 border rounded text-center shadow-lg" style="max-width: 450px;">
+            <div class="mb-4">
+                <i class="bi bi-check-circle text-success" style="font-size: 5rem;"></i>
+            </div>
+            <h2 class="h3">Order Placed Successfully!</h2>
+            <p class="text-muted mt-2">Thank you for shopping with FreshMarket. Your delivery agent is preparing your basket. Order tracking number is <strong>#FM-92841-A</strong>.</p>
+            <div class="d-flex flex-column gap-2 mt-4">
+                <button class="btn btn-primary-custom py-2" onclick="localStorage.removeItem('grocery_cart'); window.location.href='index.html';">Back to Homepage</button>
+            </div>
+        </div>
+    </div>
+
+        <!-- FOOTER -->
+    <footer class="footer-main">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Column 1: Story -->
+                <div class="col-lg-3 col-md-6">
+                    <a href="index.html" class="footer-logo">
+                        <i class="bi bi-basket3-fill text-success"></i>
+                        <span>Fresh<span class="brand-logo-accent">Market</span></span>
+                    </a>
+                    <p class="footer-desc">Premium quality grocery store delivering the finest local produce, organic farm selections, artisan dairy, and everyday home needs right to your doorstep.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Categories -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Shop Categories</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="shop.html">Fresh Fruits & Vegetables</a></li>
+                        <li><a href="shop.html">Organic Farm Boxes</a></li>
+                        <li><a href="shop.html">Milk, butter & Dairy</a></li>
+                        <li><a href="shop.html">Breads & Artisan Sourdough</a></li>
+                        <li><a href="shop.html">Cold Juices & Beverages</a></li>
+                        <li><a href="shop.html">Pantry Essentials & Snacks</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Customer Support -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Customer Support</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="faq.html">FAQ Accordion Help</a></li>
+                        <li><a href="contact.html">Store Locations Map</a></li>
+                        <li><a href="checkout.html">Track Shipping Status</a></li>
+                        <li><a href="about.html">About Quality Standards</a></li>
+                        <li><a href="faq.html">Returns & Replacement Policy</a></li>
+                        <li><a href="faq.html">Safe Payment Methods</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-links-title">Our Newsletter</h5>
+                    <p class="footer-desc">Subscribe to get seasonal organic updates, exclusive discount coupons, and farm news.</p>
+                    <form onsubmit="event.preventDefault(); alert('Subscribed successfully!');" class="d-flex flex-column gap-2">
+                        <input type="email" class="form-control py-2 px-3" placeholder="Your Email Address" required style="border-radius: var(--radius-sm); font-size: 0.9rem;">
+                        <button type="submit" class="btn btn-primary-custom py-2 w-100">Subscribe Newsletter</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center">
+                <p class="mb-2 mb-sm-0">&copy; 2026 FreshMarket Store. All Rights Reserved. Made for modern shoppers.</p>
+                <div class="d-flex gap-3">
+                    <a href="faq.html" class="text-muted">Privacy Policy</a>
+                    <a href="faq.html" class="text-muted">Terms of Service</a>
+                    <a href="faq.html" class="text-muted">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script>
+        // Dynamically load checkout totals from cartState if available
+        function renderCheckoutSummary() {
+            const list = document.getElementById('checkout-items-list');
+            const subtotalEl = document.getElementById('checkout-subtotal');
+            const taxEl = document.getElementById('checkout-tax');
+            const totalEl = document.getElementById('checkout-total');
+            
+            const storedCart = localStorage.getItem('grocery_cart');
+            if (storedCart && list && subtotalEl && taxEl && totalEl) {
+                const cart = JSON.parse(storedCart);
+                if (cart.length > 0) {
+                    list.innerHTML = '';
+                    let subtotal = 0;
+                    cart.forEach(item => {
+                        subtotal += item.price * item.qty;
+                        const row = document.createElement('div');
+                        row.className = 'd-flex justify-content-between mb-2';
+                        row.innerHTML = `
+                            <span class="text-muted small">${item.qty}x ${item.name}</span>
+                            <span class="fw-bold small">$${(item.price * item.qty).toFixed(2)}</span>
+                        `;
+                        list.appendChild(row);
+                    });
+                    const tax = subtotal * 0.08;
+                    const total = subtotal + tax;
+                    
+                    subtotalEl.innerText = `$${subtotal.toFixed(2)}`;
+                    taxEl.innerText = `$${tax.toFixed(2)}`;
+                    totalEl.innerText = `$${total.toFixed(2)}`;
+                }
+            }
+        }
+        renderCheckoutSummary();
+    </script>
+</body>
+</html>
