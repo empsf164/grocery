@@ -35,12 +35,10 @@ A commercial-grade, responsive, pixel-perfect static HTML5 template designed for
 │   ├── css/
 │   │   ├── bootstrap.min.css   # Minified Bootstrap 5.3 Grid & Utility CSS
 │   │   ├── style.css           # Custom variables and Light Mode layouts
-│   │   ├── dark.css            # Dark mode customized properties overrides
 │   │   └── animations.css      # Keyframes transition triggers & skeletons
 │   │
 │   ├── js/
 │   │   ├── main.js             # Core commerce calculation logics
-│   │   ├── theme-toggle.js     # Light/Dark controller script
 │   │   └── animations.js       # GSAP entrance registers & timelines
 │   │
 │   ├── images/
