@@ -453,9 +453,9 @@ a:hover {
     background-color: var(--color-bg);
 }
 .product-image-wrapper img {
-    max-height: 100%;
-    max-width: 100%;
-    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     transition: var(--transition-smooth);
 }
 .product-card:hover .product-image-wrapper img {
@@ -595,9 +595,10 @@ a:hover {
     height: 80px;
     border-radius: var(--radius-circle);
     object-fit: cover;
-    border: 4px solid var(--color-bg);
-    box-shadow: var(--shadow-md);
-    margin: -4rem auto 1rem auto;
+    border: 3px solid var(--color-primary);
+    box-shadow: var(--shadow-sm);
+    margin: 1.2rem auto 0.8rem auto;
+    display: block;
 }
 .testimonial-quote {
     font-size: 0.95rem;
@@ -972,5 +973,87 @@ a:hover {
     }
     .banner-card-content {
         max-width: 100%;
+    }
+}
+
+/* Blog category tabs responsive reordering (2x2 grid on mobile/tablet) */
+.blog-tabs-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+    max-width: 440px;
+    margin: 0 auto;
+}
+@media (min-width: 768px) {
+    .blog-tabs-container {
+        display: flex;
+        justify-content: center;
+        max-width: none;
+        gap: 0.5rem;
+    }
+}
+
+/* Stacking layout switch buttons and hero CTA buttons vertically on mobile */
+@media (max-width: 575.98px) {
+    #homepage-layout-switch .container {
+        flex-direction: column !important;
+        gap: 0.75rem !important;
+    }
+    #homepage-layout-switch .btn-group {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100%;
+        gap: 0.5rem;
+    }
+    #homepage-layout-switch .btn-group > .btn {
+        border-radius: var(--radius-md) !important;
+        width: 100%;
+    }
+    .hero-content .d-flex {
+        flex-direction: column !important;
+        width: 100%;
+        gap: 0.75rem !important;
+    }
+    .hero-content .d-flex > a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Social Auth Buttons hover contrast fix */
+.social-auth-btn {
+    transition: all 0.2s ease-in-out;
+}
+.social-auth-btn:hover {
+    background-color: var(--color-bg-alt) !important;
+    border-color: var(--color-text-primary) !important;
+    color: var(--color-text-primary) !important;
+}
+
+/* List/Line view card layout adjustments to prevent image and details touching */
+.product-card.list-view-card {
+    display: flex;
+    flex-direction: row !important;
+    align-items: center;
+    gap: 1.5rem;
+}
+.product-card.list-view-card .product-image-wrapper {
+    margin-bottom: 0 !important;
+    flex-shrink: 0;
+    width: 150px;
+    height: 150px;
+}
+.product-card.list-view-card .product-info-wrapper {
+    flex-grow: 1;
+}
+
+@media (max-width: 575.98px) {
+    .product-card.list-view-card {
+        gap: 0.75rem;
+        padding: 0.8rem;
+    }
+    .product-card.list-view-card .product-image-wrapper {
+        width: 100px;
+        height: 100px;
     }
 }

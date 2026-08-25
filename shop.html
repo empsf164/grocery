@@ -51,7 +51,7 @@
                     </nav>
                 </div>
                 <div class="col-xl-4 col-6 d-flex align-items-center justify-content-end gap-3">
-                    <form action="shop.html" class="search-form d-none d-sm-block flex-grow-1 max-width-250">
+                    <form action="shop.html" class="search-form d-none d-xl-block flex-grow-1 max-width-250">
                         <i class="bi bi-search search-icon"></i>
                         <input type="text" placeholder="Search groceries...">
                     </form>
@@ -849,7 +849,7 @@
                     <div class="d-flex">
                         <a href="#" class="social-icon-btn" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
                         <a href="#" class="social-icon-btn" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-                        <a href="#" class="social-icon-btn" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon-btn" aria-label="X"><i class="bi bi-twitter-x"></i></a>
                         <a href="#" class="social-icon-btn" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
                     </div>
                 </div>
@@ -918,6 +918,7 @@
                 listBtn.classList.remove('active');
                 catalogGrid.style.gridTemplateColumns = 'repeat(auto-fill, minmax(250px, 1fr))';
                 catalogGrid.querySelectorAll('.product-card').forEach(card => {
+                    card.classList.remove('list-view-card');
                     card.style.flexDirection = 'column';
                     card.querySelector('.product-bottom-bar').style.borderTop = '1px dashed var(--color-border)';
                 });
@@ -928,6 +929,7 @@
                 gridBtn.classList.remove('active');
                 catalogGrid.style.gridTemplateColumns = '1fr';
                 catalogGrid.querySelectorAll('.product-card').forEach(card => {
+                    card.classList.add('list-view-card');
                     card.style.flexDirection = 'row';
                     card.querySelector('.product-bottom-bar').style.borderTop = 'none';
                 });

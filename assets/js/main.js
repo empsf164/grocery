@@ -132,6 +132,26 @@ function initGlobalListeners() {
             const name = compareBtn.getAttribute('data-name');
             toggleCompare(id, name);
         }
+
+        // Intercept password toggle buttons
+        const togglePwdBtn = e.target.closest('.toggle-password');
+        if (togglePwdBtn) {
+            e.preventDefault();
+            const targetId = togglePwdBtn.getAttribute('data-target');
+            const pwdInput = document.getElementById(targetId);
+            if (pwdInput) {
+                const icon = togglePwdBtn.querySelector('i');
+                if (pwdInput.type === 'password') {
+                    pwdInput.type = 'text';
+                    icon.classList.remove('bi-eye');
+                    icon.classList.add('bi-eye-slash');
+                } else {
+                    pwdInput.type = 'password';
+                    icon.classList.remove('bi-eye-slash');
+                    icon.classList.add('bi-eye');
+                }
+            }
+        }
     });
 
     // Sync header sticky state

@@ -48,11 +48,21 @@
                         <div class="row g-3 mb-3">
                             <div class="col-sm-6">
                                 <label for="reg-pwd" class="form-label small text-muted">Password</label>
-                                <input type="password" class="form-control" id="reg-pwd" required placeholder="Password">
+                                <div class="input-group">
+                                    <input type="password" class="form-control" id="reg-pwd" required placeholder="Password" style="border-top-right-radius: 0; border-bottom-right-radius: 0;">
+                                    <button class="btn btn-outline-secondary toggle-password" type="button" data-target="reg-pwd" style="border-top-right-radius: var(--radius-md); border-bottom-right-radius: var(--radius-md);">
+                                        <i class="bi bi-eye"></i>
+                                    </button>
+                                </div>
                             </div>
                             <div class="col-sm-6">
                                 <label for="reg-confpwd" class="form-label small text-muted">Confirm Password</label>
-                                <input type="password" class="form-control" id="reg-confpwd" required placeholder="Confirm">
+                                <div class="input-group">
+                                    <input type="password" class="form-control" id="reg-confpwd" required placeholder="Confirm" style="border-top-right-radius: 0; border-bottom-right-radius: 0;">
+                                    <button class="btn btn-outline-secondary toggle-password" type="button" data-target="reg-confpwd" style="border-top-right-radius: var(--radius-md); border-bottom-right-radius: var(--radius-md);">
+                                        <i class="bi bi-eye"></i>
+                                    </button>
+                                </div>
                             </div>
                         </div>
 
@@ -102,8 +112,8 @@
                         <span class="text-muted small">Or Sign Up with:</span>
                     </div>
                     <div class="d-flex gap-2 mb-4">
-                        <button class="btn btn-outline-dark flex-grow-1 py-2 text-muted small" onclick="alert('OAuth simulated!')"><i class="bi bi-google text-danger me-1"></i> Google</button>
-                        <button class="btn btn-outline-dark flex-grow-1 py-2 text-muted small" onclick="alert('OAuth simulated!')"><i class="bi bi-facebook text-primary me-1"></i> Facebook</button>
+                        <button class="btn btn-outline-dark flex-grow-1 py-2 text-muted small social-auth-btn" onclick="alert('OAuth simulated!')"><i class="bi bi-google text-danger me-1"></i> Google</button>
+                        <button class="btn btn-outline-dark flex-grow-1 py-2 text-muted small social-auth-btn" onclick="alert('OAuth simulated!')"><i class="bi bi-facebook text-primary me-1"></i> Facebook</button>
                     </div>
 
                     <div class="text-center border-top pt-3">
