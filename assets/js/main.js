@@ -154,17 +154,42 @@ function initGlobalListeners() {
         }
     });
 
-    // Sync header sticky state
+    // Sync header sticky state & Back to Top button
     const header = document.querySelector('.header-main');
-    if (header) {
-        window.addEventListener('scroll', () => {
+    
+    // Create back-to-top button dynamically
+    const backToTopBtn = document.createElement('button');
+    backToTopBtn.id = 'back-to-top';
+    backToTopBtn.className = 'back-to-top';
+    backToTopBtn.setAttribute('aria-label', 'Back to top');
+    backToTopBtn.innerHTML = '<i class="bi bi-chevron-up"></i>';
+    document.body.appendChild(backToTopBtn);
+
+    window.addEventListener('scroll', () => {
+        // Header sticky state
+        if (header) {
             if (window.scrollY > 50) {
                 header.classList.add('sticky');
             } else {
                 header.classList.remove('sticky');
             }
+        }
+        
+        // Show/hide back to top button
+        if (window.scrollY > 300) {
+            backToTopBtn.classList.add('show');
+        } else {
+            backToTopBtn.classList.remove('show');
+        }
+    });
+
+    // Scroll to top action
+    backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
         });
-    }
+    });
 }
 
 // Add Item to Cart

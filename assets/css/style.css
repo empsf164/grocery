@@ -1022,12 +1022,38 @@ a:hover {
 
 /* Social Auth Buttons hover contrast fix */
 .social-auth-btn {
-    transition: all 0.2s ease-in-out;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), 
+                background-color 0.3s ease, 
+                border-color 0.3s ease, 
+                box-shadow 0.3s ease, 
+                color 0.3s ease;
+}
+.social-auth-btn i {
+    display: inline-block;
+    transition: color 0.3s ease, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 .social-auth-btn:hover {
-    background-color: var(--color-bg-alt) !important;
-    border-color: var(--color-text-primary) !important;
-    color: var(--color-text-primary) !important;
+    transform: translateY(-3px);
+}
+.social-auth-btn.google-btn:hover {
+    background-color: #ea4335 !important;
+    border-color: #ea4335 !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 16px rgba(234, 67, 53, 0.24);
+}
+.social-auth-btn.google-btn:hover i {
+    color: #ffffff !important;
+    transform: scale(1.15);
+}
+.social-auth-btn.facebook-btn:hover {
+    background-color: #1877f2 !important;
+    border-color: #1877f2 !important;
+    color: #ffffff !important;
+    box-shadow: 0 8px 16px rgba(24, 119, 242, 0.24);
+}
+.social-auth-btn.facebook-btn:hover i {
+    color: #ffffff !important;
+    transform: scale(1.15);
 }
 
 /* List/Line view card layout adjustments to prevent image and details touching */
@@ -1056,4 +1082,58 @@ a:hover {
         width: 100px;
         height: 100px;
     }
+}
+
+/* Premium Back to Top Button */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-circle, 50%);
+    background-color: var(--color-primary, #16A34A);
+    color: #ffffff !important;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px) scale(0.8);
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), 
+                background-color 0.3s ease, 
+                box-shadow 0.3s ease, 
+                opacity 0.3s ease, 
+                visibility 0.3s ease;
+    z-index: 1080;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+}
+
+.back-to-top:hover {
+    background-color: var(--color-secondary, #65A30D);
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 8px 20px rgba(101, 163, 13, 0.4);
+}
+
+.back-to-top:active {
+    transform: translateY(-2px) scale(0.95);
+}
+
+.back-to-top i {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.back-to-top:hover i {
+    transform: translateY(-3px);
 }
